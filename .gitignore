@@ -1,0 +1,87 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Virtual Environments
+# ===============================
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# ===============================
+# Package / Build Artifacts
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Optional: ignore notebook diffs entirely
+# (recommended for ML projects)
+*.ipynb
+
+# ===============================
+# Logs & Temp Files
+# ===============================
+*.log
+*.tmp
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.iml
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Environment & Secrets
+# ===============================
+.env
+.env.*
+*.key
+*.pem
+secrets.yaml
+secrets.json
+
+# ===============================
+# ML / LangChain / Vector DB
+# ===============================
+chroma_db/
+faiss_index/
+*.sqlite
+*.db
+
+# ===============================
+# Testing / Coverage
+# ===============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===============================
+# MyPy / Ruff / Linters
+# ===============================
+.mypy_cache/
+.ruff_cache/
